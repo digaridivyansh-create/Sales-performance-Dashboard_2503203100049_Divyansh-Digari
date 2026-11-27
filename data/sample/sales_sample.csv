@@ -1,0 +1,6 @@
+"sales_id","order_id","order_date","customer_id","product_id","region_id","quantity","unit_price","discount_pct","payment_method"
+"SALE00001","ORD01006","2025-08-12","CUST0496","PROD021","R04","5","24914.62","0.25","Credit Card"
+"SALE00002","ORD00748","2024-04-26","CUST0167","PROD025","R04","5","34397.4","0.3","Net Banking"
+"SALE00003","ORD00056","2025-04-17","CUST0103","PROD038","R03","3","10514.95","0.25","Credit Card"
+"SALE00004","ORD01678","2025-02-22","CUST0225","PROD052","R03","5","18184.8","0.3","Cash"
+"SALE00005","ORD00316","2025-03-09","CUST0072","PROD041","R02","5","19763.54","0.05","Cash"

@@ -1,0 +1,7 @@
+﻿issue,rows_affected,rule_applied
+Exact duplicate sales records,8,Kept the first occurrence and removed subsequent exact copies
+Missing sales region IDs recovered,10,Filled missing region IDs using the matching customer record
+Sales records with unresolved region IDs,0,Moved unresolved records to a separate quarantine file for review
+Sales records with invalid quantities,6,Moved zero or negative quantity records to quarantine
+Sales records with discounts above 50%,8,Flagged records for investigation and retained them in cleaned sales
+Return records without a matching cleaned sales record,0,Moved unmatched returns to quarantine for review

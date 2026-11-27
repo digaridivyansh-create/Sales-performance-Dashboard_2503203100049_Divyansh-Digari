@@ -1,0 +1,61 @@
+﻿product_id,product_name,category,subcategory,unit_cost,list_price
+PROD001,Laptops Product 01,Electronics,Laptops,1652.19,2825.55
+PROD002,Storage Product 02,Furniture,Storage,22831.87,39440.4
+PROD003,Men Product 03,Clothing,Men,314.32,515.9
+PROD004,Cookware Product 04,Home & Kitchen,Cookware,565.64,1005.57
+PROD005,Office Tools Product 05,Office Supplies,Office Tools,24440.36,29663.61
+PROD006,Accessories Product 06,Electronics,Accessories,16899.72,31178.87
+PROD007,Chairs Product 07,Furniture,Chairs,2809.36,3587.7
+PROD008,Men Product 08,Clothing,Men,6138.08,10409.11
+PROD009,Appliances Product 09,Home & Kitchen,Appliances,20408.08,28854.16
+PROD010,Printers Product 10,Office Supplies,Printers,2113.63,4158.44
+PROD011,Laptops Product 11,Electronics,Laptops,14190.3,28269.72
+PROD012,Chairs Product 12,Furniture,Chairs,7604.37,14162.76
+PROD013,Men Product 13,Clothing,Men,16395.33,30931.03
+PROD014,Cookware Product 14,Home & Kitchen,Cookware,2473.49,3718.67
+PROD015,Office Tools Product 15,Office Supplies,Office Tools,11978.73,20476.42
+PROD016,Accessories Product 16,Electronics,Accessories,4408.88,7053.71
+PROD017,Tables Product 17,Furniture,Tables,16175.94,23698.02
+PROD018,Men Product 18,Clothing,Men,22385.56,43323.26
+PROD019,Cookware Product 19,Home & Kitchen,Cookware,5403.71,10237.29
+PROD020,Office Tools Product 20,Office Supplies,Office Tools,11966.18,14805.15
+PROD021,Mobiles Product 21,Electronics,Mobiles,17158.05,24438.18
+PROD022,Storage Product 22,Furniture,Storage,14153.22,17356.4
+PROD023,Women Product 23,Clothing,Women,539.1,736.26
+PROD024,Cookware Product 24,Home & Kitchen,Cookware,18843.52,33356.22
+PROD025,Printers Product 25,Office Supplies,Printers,23232.54,33441.42
+PROD026,Accessories Product 26,Electronics,Accessories,6125.73,11441.15
+PROD027,Tables Product 27,Furniture,Tables,16974.32,27709.73
+PROD028,Women Product 28,Clothing,Women,18926.89,24831.33
+PROD029,Decor Product 29,Home & Kitchen,Decor,18145.46,29044.25
+PROD030,Printers Product 30,Office Supplies,Printers,1484.36,2300.27
+PROD031,Mobiles Product 31,Electronics,Mobiles,8613.73,15635.68
+PROD032,Storage Product 32,Furniture,Storage,10008.07,18203.12
+PROD033,Men Product 33,Clothing,Men,15907.96,29061.27
+PROD034,Appliances Product 34,Home & Kitchen,Appliances,12341.5,18322.8
+PROD035,Printers Product 35,Office Supplies,Printers,10881.42,18974.54
+PROD036,Accessories Product 36,Electronics,Accessories,9594.81,17440.81
+PROD037,Tables Product 37,Furniture,Tables,19981.67,35377.28
+PROD038,Men Product 38,Clothing,Men,6809.1,10240.89
+PROD039,Decor Product 39,Home & Kitchen,Decor,3983.78,6022.27
+PROD040,Printers Product 40,Office Supplies,Printers,2797.79,3368.98
+PROD041,Laptops Product 41,Electronics,Laptops,11201.69,20264.72
+PROD042,Chairs Product 42,Furniture,Chairs,3442.8,4647.48
+PROD043,Women Product 43,Clothing,Women,13991.08,22524.98
+PROD044,Cookware Product 44,Home & Kitchen,Cookware,802.61,1190.38
+PROD045,Stationery Product 45,Office Supplies,Stationery,14983.58,27383.26
+PROD046,Laptops Product 46,Electronics,Laptops,456.66,699.17
+PROD047,Chairs Product 47,Furniture,Chairs,18162.37,29924.85
+PROD048,Men Product 48,Clothing,Men,14363.22,19184.47
+PROD049,Appliances Product 49,Home & Kitchen,Appliances,4362.12,6172.99
+PROD050,Printers Product 50,Office Supplies,Printers,12404.13,15512.78
+PROD051,Laptops Product 51,Electronics,Laptops,7007.65,10089.63
+PROD052,Chairs Product 52,Furniture,Chairs,9123.95,17840.77
+PROD053,Kids Product 53,Clothing,Kids,15682.09,26268.21
+PROD054,Cookware Product 54,Home & Kitchen,Cookware,11527.86,15082.96
+PROD055,Stationery Product 55,Office Supplies,Stationery,23728.26,34780.26
+PROD056,Accessories Product 56,Electronics,Accessories,9590.27,18123.3
+PROD057,Tables Product 57,Furniture,Tables,8468.2,15686.33
+PROD058,Kids Product 58,Clothing,Kids,24359.5,31884.14
+PROD059,Appliances Product 59,Home & Kitchen,Appliances,15139.8,26589.03
+PROD060,Printers Product 60,Office Supplies,Printers,7957.45,15689.38

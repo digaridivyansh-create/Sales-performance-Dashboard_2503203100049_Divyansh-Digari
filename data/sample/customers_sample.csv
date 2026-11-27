@@ -1,0 +1,6 @@
+"customer_id","customer_name","segment","city","state","region_id","signup_date"
+"CUST0001","Kabir Gupta","Consumer","Delhi","Delhi","R01","2023-04-03"
+"CUST0002","Rohan Rao","Small Business","Chennai","Tamil Nadu","R02","2022-06-28"
+"CUST0003","Aarav Sharma","Consumer","Nagpur","Maharashtra","R05","2023-03-24"
+"CUST0004","Meera Singh","Small Business","Chennai","Tamil Nadu","R02","2025-08-23"
+"CUST0005","Vihaan Mehta","Small Business","Nagpur","Maharashtra","R05","2023-07-24"

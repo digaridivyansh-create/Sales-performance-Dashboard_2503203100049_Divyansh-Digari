@@ -1,0 +1,6 @@
+"return_id","sales_id","return_date","return_quantity","return_reason","refund_amount"
+"RET0001","SALE01036","2024-10-08","1","Late Delivery","20509.18"
+"RET0002","SALE00489","2025-11-03","1","Product Not as Described","11299.62"
+"RET0003","SALE01668","2025-07-01","1","Customer Changed Mind","21895.2"
+"RET0004","SALE00011","2025-12-01","2","Wrong Item","59384.31"
+"RET0005","SALE00095","2024-02-22","3","Wrong Item","38232.56"

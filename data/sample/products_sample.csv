@@ -1,0 +1,6 @@
+"product_id","product_name","category","subcategory","unit_cost","list_price"
+"PROD001","Laptops Product 01","Electronics","Laptops","1652.19","2825.55"
+"PROD002","Storage Product 02","Furniture","Storage","22831.87","39440.4"
+"PROD003","Men Product 03","Clothing","Men","314.32","515.9"
+"PROD004","Cookware Product 04","Home & Kitchen","Cookware","565.64","1005.57"
+"PROD005","Office Tools Product 05","Office Supplies","Office Tools","24440.36","29663.61"
