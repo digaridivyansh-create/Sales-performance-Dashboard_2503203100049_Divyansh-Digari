@@ -1,0 +1,13 @@
+{
+    "total_sales_records": 2994,
+    "total_revenue_inr": 211002991.65,
+    "total_orders": 1438,
+    "total_units_sold": 13412,
+    "estimated_cogs_inr": 154369940.35,
+    "estimated_gross_profit_inr": 56633051.3,
+    "gross_profit_margin_pct": 26.84,
+    "total_return_transactions": 300,
+    "total_units_returned": 793,
+    "total_refund_amount_inr": 11369430.53,
+    "return_rate_pct": 5.91
+}

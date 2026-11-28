@@ -1,0 +1,68 @@
+﻿erDiagram
+    DIM_REGIONS ||--o{ DIM_CUSTOMERS : "has"
+    DIM_REGIONS ||--o{ FACT_SALES : "records"
+    DIM_CUSTOMERS ||--o{ FACT_SALES : "places"
+    DIM_PRODUCTS ||--o{ FACT_SALES : "includes"
+    DIM_DATE ||--o{ FACT_SALES : "dates"
+    FACT_SALES ||--o{ FACT_RETURNS : "has"
+    DIM_DATE ||--o{ FACT_RETURNS : "dates"
+
+    DIM_REGIONS {
+        string region_id PK
+        string region_name
+        string region_manager
+    }
+
+    DIM_CUSTOMERS {
+        string customer_id PK
+        string customer_name
+        string segment
+        string city
+        string state
+        string region_id FK
+        string signup_date
+    }
+
+    DIM_PRODUCTS {
+        string product_id PK
+        string product_name
+        string category
+        string subcategory
+        float unit_cost
+        float list_price
+    }
+
+    DIM_DATE {
+        int date_key PK
+        string full_date
+        int year
+        int quarter
+        int month
+        string month_name
+        int day
+        string day_name
+    }
+
+    FACT_SALES {
+        string sales_id PK
+        string order_id
+        string order_date
+        int date_key FK
+        string customer_id FK
+        string product_id FK
+        string region_id FK
+        int quantity
+        float unit_price
+        float discount_pct
+        string payment_method
+    }
+
+    FACT_RETURNS {
+        string return_id PK
+        string sales_id FK
+        string return_date
+        int return_date_key FK
+        int return_quantity
+        string return_reason
+        float refund_amount
+    }

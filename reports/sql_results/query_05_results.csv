@@ -1,0 +1,11 @@
+﻿customer_id,customer_name,segment,city,state,total_orders,units_purchased,discounted_revenue
+CUST0488,Meera Reddy,Corporate,Pune,Maharashtra,12,54,1102749.87
+CUST0258,Saanvi Das,Small Business,Bhopal,Madhya Pradesh,11,55,1083924.09
+CUST0090,Ananya Das,Consumer,Hyderabad,Telangana,12,59,1062097.16
+CUST0016,Arjun Chopra,Small Business,Surat,Gujarat,9,49,1028790.17
+CUST0397,Meera Sharma,Consumer,Ahmedabad,Gujarat,11,50,1004476.84
+CUST0187,Meera Patel,Corporate,Kochi,Kerala,8,40,1003143.57
+CUST0141,Rohan Rao,Corporate,Kochi,Kerala,9,48,989618.91
+CUST0158,Neha Joshi,Corporate,Ahmedabad,Gujarat,6,36,949668.99
+CUST0172,Isha Das,Small Business,Jaipur,Rajasthan,10,45,943001.99
+CUST0009,Kabir Mehta,Small Business,Kolkata,West Bengal,12,51,926607.92

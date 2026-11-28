@@ -1,0 +1,6 @@
+﻿payment_method,total_orders,sales_records,units_sold,discounted_revenue
+Debit Card,535,639,2917,46850167.94
+Credit Card,509,591,2637,42249014.86
+Cash,524,600,2641,42025080.59
+UPI,513,604,2623,40829184.0
+Net Banking,483,560,2594,39049544.27

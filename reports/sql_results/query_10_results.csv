@@ -1,0 +1,4 @@
+﻿segment,total_orders,total_customers,units_sold,discounted_revenue,estimated_gross_profit
+Corporate,800,179,4757,75704930.88,20921137.9
+Small Business,764,165,4636,72834676.78,19634447.8
+Consumer,714,154,4019,62463383.99,16077465.6
