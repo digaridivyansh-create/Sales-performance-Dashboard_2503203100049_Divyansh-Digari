@@ -1,0 +1,6 @@
+﻿# Core dashboard and visualization dependencies
+plotly==7.1.0
+streamlit>=1.40
+
+# Jupyter notebook kernel support
+ipykernel>=6.29
